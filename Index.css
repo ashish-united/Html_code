@@ -1,0 +1,59 @@
+body
+{
+    background-color: yellow;
+}
+
+/*Desndent comment */
+body p{
+ color: blue;
+}
+/*parent child*/
+body > div
+{
+    font-size: smaller;
+}
+/*Adjacent sibling slector -> Just below div*/
+div + p{
+  color: white;
+}
+/*General Sibling Slector -> takes all child*/
+div ~p{
+    background-color: blue;
+}
+/*Pseudo Classes*/
+#header
+{
+    height: 50px;
+    background-color: white;
+}
+
+/* unvisited*/
+a:link{
+    color: black;
+}
+/* visited*/
+a:visited{
+    color: red;
+}
+/* change button color after takin the curser there */
+a:hover{
+
+    color: black;
+    font-size: larger;
+}
+a:active{
+    color: darkslategrey;
+}
+
+a.highlight:hover{
+
+    font-style: italic;
+}
+#kutta{
+    height: 20px;
+    background-color: black;
+}
+#kutta:hover
+{
+    background-color: aliceblue;
+}
